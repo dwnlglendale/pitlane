@@ -1,0 +1,6 @@
+@PitLane_HostAddress = http://localhost:5003
+
+GET {{PitLane_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
