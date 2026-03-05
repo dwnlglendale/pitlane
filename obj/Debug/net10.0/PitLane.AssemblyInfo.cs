@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PitLane")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+25da759554456375d9b076994a1fbf7233e6967c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PitLane")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PitLane")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
